@@ -40,6 +40,9 @@
          The default is false. -->
     <bool name="config_suspendWhenScreenOffDueToProximity">true</bool>
 
+    <!-- Whether the AudioService should use /dev/input/event* for audio jack detection. -->
+    <bool name="config_useDevInputEventForAudioJack">true</bool>
+
     <!-- Minimum screen brightness setting allowed by power manager.
          -2 is invalid so setting will resort to int value specified above.
          Set this to 0.0 to allow screen to go to minimal brightness.
@@ -345,8 +348,4 @@
         <item>1006</item> <!--item>sensorLocationY</item-->
         <item>115</item> <!--item>sensorRadius</item-->
     </array>
-
-    <!-- Setting this true forces the headset jack switches to use the /dev/input/event
-          subsystem rather than the uevent framework. -->
-    <bool name="config_useDevInputEventForAudioJack">true</bool>
 </resources>

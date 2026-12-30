@@ -20,11 +20,13 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/motorola/sm6450-common',
+    'vendor/motorola/sm6450-common',
     'hardware/motorola',
     'hardware/qcom-caf/sm8450-6.6',
-    'vendor/motorola/sm6450-common',
+    'hardware/qcom-caf/wlan',
+    'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/commonsys-intf/display',
+    'vendor/qcom/opensource/dataservices',
 ]
 
 blob_fixups: blob_fixups_user_type = {
@@ -50,7 +52,6 @@ module = ExtractUtilsModule(
     blob_fixups=blob_fixups,
     lib_fixups=lib_fixups,
     namespace_imports=namespace_imports,
-    add_firmware_proprietary_file=True,
     extract_fns=extract_fns,
     add_generated_carriersettings=True,
 )
